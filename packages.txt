@@ -1,0 +1,8 @@
+portaudio19-dev
+libsndfile1
+libsndfile1-dev
+libjpeg-dev
+zlib1g-dev
+build-essential
+pkg-config
+libffi-dev
